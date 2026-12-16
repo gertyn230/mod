@@ -1,0 +1,17 @@
+itemGroup.technoarcana=TechnoArcana
+tile.technoarcana.ether_ore.name=Ether Ore
+tile.technoarcana.pylon.name=Ether Pylon
+tile.technoarcana.altar.name=Resonance Altar
+item.technoarcana.ether_shard.name=Ether Shard
+item.technoarcana.staff_frame.name=Staff Frame
+item.technoarcana.staff.name=Technomagic Staff
+item.technoarcana.magnet.name=Ether Magnet
+item.technoarcana.gravity_boots.name=Gravity Boots
+mode.technoarcana.blink=Mode: Blink
+mode.technoarcana.storm=Mode: Storm
+mode.technoarcana.vortex=Mode: Vortex
+tip.technoarcana.charge=Ether: %s / %s
+msg.technoarcana.pylon=Pylon charge: %s / %s
+msg.technoarcana.empty=Staff is empty: use it on a pylon
+msg.technoarcana.structure=Needs 4 pylons with two empty blocks between each and the altar
+msg.technoarcana.power=Not enough ether: %s / %s

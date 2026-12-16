@@ -1,0 +1,17 @@
+itemGroup.technoarcana=TechnoArcana
+tile.technoarcana.ether_ore.name=Ефірна руда
+tile.technoarcana.pylon.name=Ефірний пілон
+tile.technoarcana.altar.name=Резонансний вівтар
+item.technoarcana.ether_shard.name=Ефірний осколок
+item.technoarcana.staff_frame.name=Заготовка посоха
+item.technoarcana.staff.name=Техномагічний посох
+item.technoarcana.magnet.name=Ефірний магніт
+item.technoarcana.gravity_boots.name=Гравітаційні чоботи
+mode.technoarcana.blink=Режим: Стрибок крізь простір
+mode.technoarcana.storm=Режим: Буря
+mode.technoarcana.vortex=Режим: Вир
+tip.technoarcana.charge=Ефір: %s / %s
+msg.technoarcana.pylon=Заряд пілона: %s / %s
+msg.technoarcana.empty=Посох розряджений: клацни ним по пілону
+msg.technoarcana.structure=Потрібні 4 пілони: по два порожні блоки від вівтаря з кожної сторони
+msg.technoarcana.power=Мало ефіру: %s / %s
