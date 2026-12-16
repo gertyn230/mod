@@ -1,0 +1,23 @@
+plugins {
+    id "java"
+    id "com.gtnewhorizons.retrofuturagradle" version "1.4.1"
+}
+
+group = "technoarcana"
+version = "1.0.0"
+
+java {
+    toolchain { languageVersion.set(JavaLanguageVersion.of(8)) }
+}
+
+minecraft {
+    mcVersion.set("1.7.10")
+    username.set("Developer")
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = "UTF-8" }
+
+processResources {
+    inputs.property "version", project.version
+    filesMatching("mcmod.info") { expand "version": project.version }
+}
